@@ -5,7 +5,7 @@ event-driven journeys and campaign analytics. Identify users, segment them,
 send campaigns, and track delivery/engagement (delivered, opened, clicked)
 end to end.
 
-**[api.payghaam.com](https://api.payghaam.com)** · support@payghaam.com
+**(https://api.payghaam.com)** · help@payghaam.com
 
 ## SDKs
 
